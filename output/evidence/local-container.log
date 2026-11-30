@@ -1,0 +1,27 @@
+﻿INFO:     172.17.0.1:60894 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49928 - "GET /version HTTP/1.1" 200 OK
+INFO:     172.17.0.1:40594 - "POST /chat HTTP/1.1" 400 Bad Request
+INFO:     172.17.0.1:33536 - "POST /chat HTTP/1.1" 200 OK
+INFO:     172.17.0.1:46596 - "POST /chat HTTP/1.1" 200 OK
+INFO:     172.17.0.1:58902 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     172.17.0.1:58902 - "GET /version HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36776 - "POST /chat HTTP/1.1" 200 OK
+docker : INFO:     Started server process [1]
+At line:3 char:1
++ docker logs day16-local 2>&1 |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:     Started server  
+   process [1]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO:     Waiting for application startup.
+INFO:     agent_ready version=local provider=gemini 
+model=gemini-3.1-flash-lite
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+INFO:     chat_ok request_id=5e9a531763ed4fd494222dac8a6d307d 
+version=local latency_ms=6327 tool_calls=1
+INFO:     chat_ok request_id=957b1f8127a9456d9b4827cde4f245a1 
+version=local latency_ms=2362 tool_calls=1
+INFO:     chat_ok request_id=596b145f53c24760a5c004a1354d9d86 
+version=local latency_ms=2497 tool_calls=1
